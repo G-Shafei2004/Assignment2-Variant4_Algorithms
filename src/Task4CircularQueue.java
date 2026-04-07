@@ -1,14 +1,4 @@
-/*
-Task 4: Circular Queue (Ring Buffer)
 
-Idea:
-Use an array with front and rear pointers.
-Use modulo (%) to make it circular.
-Keep track of size to check if full or empty.
-
-Time Complexity: O(1) for all operations
-Space Complexity: O(n)
-*/
 
 public class Task4CircularQueue {
 

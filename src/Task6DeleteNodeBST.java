@@ -1,17 +1,4 @@
-/*
-Task 6: Delete a Node in Binary Search Tree
 
-Idea:
-Search for the node by comparing the key with current node value.
-Handle 3 cases:
-1) no child
-2) one child
-3) two children
-For two children, replace with the smallest value in right subtree.
-
-Time Complexity: O(h)
-Space Complexity: O(h)
-*/
 
 public class Task6DeleteNodeBST {
 

@@ -1,24 +1,6 @@
 import java.util.Collections;
 import java.util.PriorityQueue;
 
-/*
-Task 7: Median from Data Stream
-
-Idea:
-Use two heaps:
-1) Max-Heap for the smaller half
-2) Min-Heap for the larger half
-Balance both heaps after each insertion.
-If sizes are equal, median is average of two tops.
-Otherwise, median is the top of max-heap.
-
-Time Complexity:
-addNum -> O(log n)
-findMedian -> O(1)
-
-Space Complexity: O(n)
-*/
-
 public class Task7MedianFromDataStream {
 
     static class MedianFinder {

@@ -1,15 +1,5 @@
 import java.util.Stack;
-/*
-Task 3: Next Greater Element
 
-Idea:
-Traverse the array from right to left and use a stack.
-Remove all smaller or equal elements from the stack.
-If stack is empty, answer is -1, otherwise top of stack is the next greater element.
-
-Time Complexity: O(n)
-Space Complexity: O(n)
-*/
 public class Task3NextGreaterElement {
 
     public static int[] nextGreaterElements(int[] arr) {

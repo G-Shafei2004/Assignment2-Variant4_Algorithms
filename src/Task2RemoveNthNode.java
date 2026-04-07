@@ -1,14 +1,4 @@
 public class Task2RemoveNthNode {
-    /*
-    Task 2: Remove N-th Node From End of Linked List
-
-    Idea:
-    Use two pointers with a dummy node. Move fast pointer ahead by n+1 steps,
-    then move both pointers until fast reaches the end. Delete the target node.
-
-    Time Complexity: O(n)
-    Space Complexity: O(1)
-    */
     static class ListNode {
         int val;
         ListNode next;

@@ -1,16 +1,5 @@
 import java.util.HashSet;
 
-/*
-Task 5: Longest Substring Without Repeating Characters
-
-Idea:
-Use sliding window with two pointers (left and right).
-Use a HashSet to store characters in current window.
-If duplicate appears, remove from left until valid.
-
-Time Complexity: O(n)
-Space Complexity: O(n)
-*/
 
 public class Task5LongestSubstring {
 
